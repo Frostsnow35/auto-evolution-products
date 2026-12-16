@@ -1,10 +1,10 @@
-# 每日自动化报告 - 2026-12-16
+# 每日自动化报告 - 2026-12-17
 
-- 生成时间：2026-12-16 16:16:45 CST
+- 生成时间：2026-12-17 07:39:32 CST
 - 执行位置：GitHub Actions（GitHub 托管）
 - Actions 页面可见：是
 - 目标产品：`product-2026-03-10-semantic-fs`
-- 执行前 HEAD：`9f163513d1e06fae6abbd8be2e4b358df42bdf64`
+- 执行前 HEAD：`75ec952b44a1920d9b44b95c14c76f8780a1158a`
 - Ollama 说明：Ollama 未启动只影响本地测试/验证深度，不影响本 GitHub-hosted 提交。
 
 ## 本轮交付
